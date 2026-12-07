@@ -4,7 +4,11 @@
   "description": "A Speccadex közös backendje, amelyet a webes, az asztali és a mobil alkalmazás is használ.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "tsx src/db/seed.ts",
+    "db:sync-prices": "tsx src/db/sync-prices.ts"
   },
   "repository": {
     "type": "git",
@@ -19,6 +23,7 @@
   },
   "homepage": "https://github.com/Speccadex/speccadex-backend#readme",
   "dependencies": {
+    "cheerio": "^1.2.0",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^1.0.0-rc.5",
     "pg": "^8.23.1"

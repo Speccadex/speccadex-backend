@@ -96,7 +96,7 @@ export const relations = defineRelations(schema, (r) => ({
 			to: r.storage.id
 		}),
 	},
-	case: {
+	pcCase: {
 		builds: r.many.builds(),
 	},
 	cpuCooler: {
